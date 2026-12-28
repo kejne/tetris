@@ -27,7 +27,7 @@ public class GameTile {
     }
     
     public void update() {
-        blocks.get(0);
+        blocks.forEach((block) -> block.moveDown());
     }
     
     public void draw() {
