@@ -50,6 +50,7 @@ public class Game {
 //            blocks.stream().forEach((block) -> {
 //                block.draw();
 //            });
+            activeTile.update();
             activeTile.draw();
             
             Display.update();

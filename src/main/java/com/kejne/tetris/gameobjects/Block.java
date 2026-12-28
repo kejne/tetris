@@ -22,6 +22,10 @@ public class Block {
         this.gameColor = color;
     }
 
+    public void moveDown() {
+        coordinate.setY(coordinate.getY() - 1);
+    }
+
     public void draw() {
         
 	    gameColor.setGlColor();
